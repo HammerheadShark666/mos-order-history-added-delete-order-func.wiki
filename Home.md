@@ -2,7 +2,7 @@
 
 The **mos-order-history-added-delete-order-func** is a service bus triggered Azure function.  
 
-When an order history record has been created, the order id is placed onto the Service Bus (**sbns-microservices-order-system**) queue  (**sbq-order-history-added**). The **mos-order-history-added-delete-order-func** picks up the message from the queue and deletes the order from the database 
+When an order history record has been created, the order id is placed onto the Service Bus (**sbns-microservices-order-system**) queue **sbq-order-history-added**. The **mos-order-history-added-delete-order-func** picks up the message from the queue and deletes the order from the database 
   
 &nbsp;  
  
